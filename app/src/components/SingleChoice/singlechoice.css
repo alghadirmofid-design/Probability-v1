@@ -1,0 +1,19 @@
+.single-choice{
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+    margin-top:40px;
+}
+
+.choice-button{
+    padding:18px;
+    font-size:22px;
+    border-radius:14px;
+    border:none;
+    cursor:pointer;
+    background:#edf2ff;
+}
+
+.choice-button:hover{
+    background:#dbe4ff;
+}

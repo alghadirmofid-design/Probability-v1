@@ -1,0 +1,87 @@
+.navigation{
+
+    position:fixed;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    height:72px;
+
+    background:#ffffff;
+
+    border-top:1px solid #e5e7eb;
+
+    display:flex;
+
+    flex-direction:row-reverse;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 24px;
+
+    z-index:1000;
+
+}
+
+.navigation__button{
+
+    min-width:140px;
+
+    height:46px;
+
+    border-radius:12px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+/* ادامه */
+
+.navigation__button:last-child{
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.navigation__button:last-child:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* بازگشت */
+
+.navigation__button:first-child{
+
+    background:white;
+
+    color:#374151;
+
+    border:1px solid #d1d5db;
+
+}
+
+.navigation__button:first-child:hover:not(:disabled){
+
+    background:#f3f4f6;
+
+}
+
+.navigation__button:disabled{
+
+    opacity:.45;
+
+    cursor:not-allowed;
+
+}
