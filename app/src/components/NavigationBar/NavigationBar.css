@@ -2,79 +2,57 @@
 
     position:fixed;
 
+    bottom:0;
     left:0;
     right:0;
-    bottom:0;
 
-    height:72px;
+    height:60px;
 
-    background:#ffffff;
+    background:#fff;
 
-    border-top:1px solid #e5e7eb;
+    border-top:1px solid var(--color-border);
 
     display:flex;
-
-    flex-direction:row-reverse;
 
     justify-content:space-between;
 
     align-items:center;
 
-    padding:0 24px;
-
-    z-index:1000;
+    padding:0 20px;
 
 }
 
 .navigation__button{
 
-    min-width:140px;
+    min-width:120px;
 
-    height:46px;
+    height:40px;
 
-    border-radius:12px;
-
-    font-size:17px;
-
-    cursor:pointer;
-
-    transition:.2s;
-
-}
-
-/* ادامه */
-
-.navigation__button:last-child{
+    border-radius:var(--radius-button);
 
     border:none;
 
-    background:#2563eb;
+    font-size:var(--font-button);
+
+    cursor:pointer;
+
+}
+
+.navigation__button:first-child{
+
+    background:var(--color-primary);
 
     color:white;
 
 }
 
-.navigation__button:last-child:hover{
-
-    background:#1d4ed8;
-
-}
-
-/* بازگشت */
-
-.navigation__button:first-child{
+.navigation__button--secondary{
 
     background:white;
 
-    color:#374151;
+    color:var(--color-text);
 
-    border:1px solid #d1d5db;
-
-}
-
-.navigation__button:first-child:hover:not(:disabled){
-
-    background:#f3f4f6;
+    border:1px solid var(--color-border);
 
 }
 

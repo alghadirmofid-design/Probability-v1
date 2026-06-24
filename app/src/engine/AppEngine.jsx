@@ -5,6 +5,7 @@ import SingleChoice from "../components/SingleChoice";
 import NavigationBar from "../components/NavigationBar";
 
 export default function AppEngine({ lesson }) {
+
   const [pageIndex, setPageIndex] = useState(0);
   const [history, setHistory] = useState([]);
 
@@ -22,16 +23,13 @@ export default function AppEngine({ lesson }) {
   }
 
   function back() {
-    setHistory((h) => {
-      if (h.length === 0) return h;
+    if (history.length === 0) return;
 
-      const copy = [...h];
-      const previous = copy.pop();
+    const copy = [...history];
+    const previous = copy.pop();
 
-      setPageIndex(previous);
-
-      return copy;
-    });
+    setHistory(copy);
+    setPageIndex(previous);
   }
 
   const components = {
@@ -42,16 +40,19 @@ export default function AppEngine({ lesson }) {
   const Component = components[page.component];
 
   return (
-    <>
-      {Component ? (
-        <Component
-          page={page}
-        />
-      ) : (
-        <div style={{ padding: 40 }}>
-          کامپوننت "{page.component}" هنوز ساخته نشده است.
-        </div>
-      )}
+    <div className="app">
+
+      <main className="app__content">
+
+        {Component ? (
+          <Component page={page} />
+        ) : (
+          <div style={{ padding: 40 }}>
+            کامپوننت "{page.component}" هنوز ساخته نشده است.
+          </div>
+        )}
+
+      </main>
 
       <NavigationBar
         onBack={back}
@@ -59,6 +60,7 @@ export default function AppEngine({ lesson }) {
         canGoBack={history.length > 0}
         canGoNext={pageIndex < lesson.pages.length - 1}
       />
-    </>
+
+    </div>
   );
 }
