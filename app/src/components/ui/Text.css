@@ -1,0 +1,15 @@
+.text{
+
+    margin-top:18px;
+
+    font-size:var(--font-text);
+
+    line-height:2;
+
+    color:var(--color-text-light);
+
+    text-align:right;
+
+    white-space:pre-line;
+
+}

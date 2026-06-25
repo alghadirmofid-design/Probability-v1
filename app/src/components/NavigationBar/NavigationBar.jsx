@@ -1,3 +1,4 @@
+import Button from "../ui/Button";
 import "./NavigationBar.css";
 
 export default function NavigationBar({
@@ -9,21 +10,20 @@ export default function NavigationBar({
   return (
     <footer className="navigation">
 
-      <button
-        className="navigation__button"
+      <Button
         onClick={onNext}
         disabled={!canGoNext}
       >
         ادامه
-      </button>
+      </Button>
 
-      <button
-        className="navigation__button navigation__button--secondary"
+      <Button
+        variant="secondary"
         onClick={onBack}
         disabled={!canGoBack}
       >
         بازگشت
-      </button>
+      </Button>
 
     </footer>
   );

@@ -1,3 +1,1 @@
-import SingleChoice from "./SingleChoice";
-
-export default SingleChoice;
+export { default } from "./SingleChoice";

@@ -1,0 +1,29 @@
+.reflection-question{
+
+    margin-bottom:24px;
+
+    line-height:2;
+
+}
+
+.reflection-textarea{
+
+    width:100%;
+
+    min-height:180px;
+
+    resize:vertical;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#f8fafc;
+
+    padding:20px;
+
+    font-size:18px;
+
+    outline:none;
+
+}

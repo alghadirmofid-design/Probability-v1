@@ -1,48 +1,39 @@
+import Page from "../ui/Page";
+import Card from "../ui/Card";
+import Title from "../ui/Title";
+import Text from "../ui/Text";
+
 import "./SingleChoice.css";
 
 export default function SingleChoice({
   page,
-  onSelect,
-  onBack,
+  selected = null,
+  onSelect = () => {},
 }) {
   return (
-    <main className="hero">
-      <section className="hero__card">
+    <Page>
+      <Card>
 
-        <h1 className="hero__title">
-          {page.title}
-        </h1>
+        <Title>{page.title}</Title>
 
-        <p className="hero__text">
-          {page.text}
-        </p>
+        <Text>{page.text}</Text>
 
-        <div className="single-choice">
-
-          {page.options.map((option) => (
+        <div className="single-choice__options">
+          {page.options.map((option, index) => (
             <button
-              key={option}
-              className="choice-button"
-              onClick={() => onSelect(option)}
+              key={index}
+              type="button"
+              className={`single-choice__option ${
+                selected === index ? "single-choice__option--selected" : ""
+              }`}
+              onClick={() => onSelect(index)}
             >
               {option}
             </button>
           ))}
-
         </div>
 
-        <div className="hero__actions">
-
-          <button
-            className="hero__button hero__button--secondary"
-            onClick={onBack}
-          >
-            بازگشت
-          </button>
-
-        </div>
-
-      </section>
-    </main>
+      </Card>
+    </Page>
   );
 }

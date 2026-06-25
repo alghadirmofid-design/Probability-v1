@@ -1,18 +1,23 @@
+import Page from "../ui/Page";
 import Card from "../ui/Card";
+import Title from "../ui/Title";
+import Text from "../ui/Text";
 import "./Hero.css";
+
+
 
 export default function Hero({ page }) {
   return (
-    <Card>
+    <Page>
 
-      <h1 className="hero__title">
-        {page.title}
-      </h1>
+      <Card>
 
-      <p className="hero__text">
-        {page.text}
-      </p>
+        <Title>{page.title}</Title>
 
-    </Card>
+        <Text>{page.text}</Text>
+
+      </Card>
+
+    </Page>
   );
 }

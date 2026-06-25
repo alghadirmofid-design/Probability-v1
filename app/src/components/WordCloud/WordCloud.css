@@ -1,0 +1,39 @@
+.wordcloud-description{
+
+    margin-bottom:28px;
+
+}
+
+.wordcloud-container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:24px;
+
+    padding:20px;
+
+}
+
+.wordcloud-word{
+
+    display:inline-block;
+
+    font-weight:700;
+
+    line-height:1;
+
+    transition:.2s;
+
+    cursor:default;
+
+}
+
+.wordcloud-word:hover{
+
+    transform:scale(1.08);
+
+}

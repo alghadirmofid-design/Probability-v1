@@ -1,0 +1,29 @@
+.peerstags-description{
+
+    margin-bottom:24px;
+
+}
+
+.peerstags-list{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+.peerstags-tag{
+
+    background:#eef2ff;
+
+    color:#4338ca;
+
+    border-radius:999px;
+
+    padding:10px 16px;
+
+    font-size:16px;
+
+}

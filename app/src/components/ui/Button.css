@@ -1,0 +1,55 @@
+.button{
+
+    min-width:120px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:var(--radius-button);
+
+    font-size:var(--font-button);
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+.button--primary{
+
+    background:var(--color-primary);
+
+    color:white;
+
+}
+
+.button--primary:hover:not(:disabled){
+
+    filter:brightness(.95);
+
+}
+
+.button--secondary{
+
+    background:white;
+
+    color:var(--color-text);
+
+    border:1px solid var(--color-border);
+
+}
+
+.button--secondary:hover:not(:disabled){
+
+    background:#f3f4f6;
+
+}
+
+.button:disabled{
+
+    opacity:.45;
+
+    cursor:not-allowed;
+
+}

@@ -1,0 +1,13 @@
+.title{
+
+    margin:0;
+
+    font-size:var(--font-title);
+
+    line-height:1.6;
+
+    color:var(--color-text);
+
+    text-align:right;
+
+}

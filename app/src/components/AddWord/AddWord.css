@@ -1,0 +1,27 @@
+.addword-question{
+
+    margin-bottom:24px;
+
+    line-height:2;
+
+}
+
+.addword-input{
+
+    width:100%;
+
+    max-width:360px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:#f8fafc;
+
+    padding:18px;
+
+    font-size:18px;
+
+    outline:none;
+
+}

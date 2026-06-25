@@ -1,0 +1,61 @@
+.results-description{
+
+    margin-bottom:28px;
+
+}
+
+.results-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+.result-row{
+
+    display:grid;
+
+    grid-template-columns:140px 1fr 60px;
+
+    gap:16px;
+
+    align-items:center;
+
+}
+
+.result-label{
+
+    font-size:16px;
+
+}
+
+.result-bar{
+
+    height:14px;
+
+    background:#e5e7eb;
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+}
+
+.result-fill{
+
+    height:100%;
+
+    background:#2563eb;
+
+}
+
+.result-value{
+
+    text-align:left;
+
+    font-weight:600;
+
+}
